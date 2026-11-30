@@ -1,0 +1,22 @@
+{
+  "id": "2026-11-30-student-manage-system-ea0332eb",
+  "project": "student-manage-system",
+  "project_url": "https://github.com/sourav-bwn/student-manage-system",
+  "headline": "Keep student records in one place.",
+  "features": [
+    "Attendance",
+    "Grades",
+    "Local demo only"
+  ],
+  "linkedin": "I put together this student management dashboard to organize academic records, attendance tracking, and grades within a single browser screen.\n\nIt is strictly a local demo rather than a production setup, so it operates with sample records instead of handling real student information. Both the live demo and the repository are accessible if you want to look around the interface.\n\nDemo: https://sourav-bwn.github.io/student-manage-system/\nCode: https://github.com/sourav-bwn/student-manage-system",
+  "instagram": "I built this browser dashboard to keep attendance, grades, and academic records in one place. It is strictly a local demo rather than a production service designed for actual student data.\n\nCode: https://github.com/sourav-bwn/student-manage-system\nDemo: https://sourav-bwn.github.io/student-manage-system/",
+  "generation": "gemini",
+  "status": "pending",
+  "created_at": "2026-11-30T16:00:56.111Z",
+  "image_files": [
+    "screenshot-1.png",
+    "screenshot-2.png",
+    "screenshot-3.png"
+  ],
+  "image_source": "Live public demo with sample data, visually reviewed 2026-09-29"
+}
