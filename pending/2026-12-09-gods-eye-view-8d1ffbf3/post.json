@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-09-gods-eye-view-8d1ffbf3",
+  "project": "gods-eye-view",
+  "project_url": "https://github.com/sourav-bwn/gods-eye-view",
+  "headline": "A globe built for exploring live layers.",
+  "features": [
+    "Interactive 3D globe",
+    "Live data layers",
+    "Open-source project"
+  ],
+  "linkedin": "I put together God's Eye View as an open-source project to explore live spatial data on an interactive 3D globe in the browser. The idea was to bring together open-source spatial intelligence layers into a single navigable view.\n\nBecause the project pulls from live feeds, certain layers rely directly on third-party API access and can be affected if those external endpoints go down. You can check out the source code and layer setup on GitHub.\n\nCode: https://github.com/sourav-bwn/gods-eye-view",
+  "instagram": "God's Eye View is an interactive 3D globe running in the browser for viewing live, open-source spatial intelligence data. Just note that some layers depend on third-party API access, so their availability hinges on those external services.\n\nCode: https://github.com/sourav-bwn/gods-eye-view",
+  "generation": "gemini",
+  "status": "pending",
+  "created_at": "2026-12-09T18:16:51.991Z",
+  "image_files": [],
+  "image_status": "Needs Sourav to review and supply a real app screenshot before posting"
+}
