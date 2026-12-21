@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-21-attendance-system-71582563",
+  "project": "attendance-system",
+  "project_url": "https://github.com/sourav-bwn/attendance-system",
+  "headline": "Less time on records. More time for students.",
+  "features": [
+    "Date-based auto-save",
+    "Search and live stats",
+    "Excel + CSV export"
+  ],
+  "linkedin": "AttendEase is an attendance tracker I built to work inside the browser. It handles student presence with per-date auto-save, letting you filter, search, and monitor live attendance stats as you mark entries.\n\nWhen records need to be kept or reviewed outside the browser, you can generate Excel exports, create CSV backups, or print the sheets. The source code is available on GitHub.\n\nCode: https://github.com/sourav-bwn/attendance-system",
+  "instagram": "AttendEase is a browser-based tracker I created for student attendance. It auto-saves entries by date, displays live stats with search and filtering, and includes options to export to Excel, back up to CSV, or print.\n\nCode: https://github.com/sourav-bwn/attendance-system",
+  "generation": "gemini",
+  "status": "pending",
+  "created_at": "2026-12-21T12:14:03.454Z",
+  "image_files": [],
+  "image_status": "Needs Sourav to review and supply a real app screenshot before posting"
+}
